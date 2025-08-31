@@ -33,7 +33,7 @@ public class ProductController {
 		return "nulll";
 	}
 	
-	@GetMapping("/hello")
+	@GetMapping("/create")
 	public ResponseEntity<?>  sayHello() {
 		return ResponseEntity.ok("hello");
 	}
